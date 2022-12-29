@@ -1,5 +1,7 @@
 import time
 
+import utils.transport
+import utils.session
 move_x = [1, 1, 2, 2, -1, -1, -2, -2]
 move_y = [2, -2, 1, -1, 2, -2, 1, -1]
 
